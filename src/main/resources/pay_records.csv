@@ -1,0 +1,11 @@
+1234567,"example1@gmail.com",NEW,10000
+1255567,"example2@gmail.com",FAILED,15000
+3333333,"example3@gmail.com",NEW,55000
+3333333,"exampleBAD"
+3577333,"exampleBAD4"
+
+
+
+1234567,"example1@gmail.com",NEW,10000
+1255567,"example2@gmail.com",FAILED,15000
+3333333,"example3@gmail.com",NEW,55000

@@ -1,0 +1,5 @@
+invalidLines=3333333,"exampleBAD"	3577333,"exampleBAD4"				
+paidTotalCents= 160000
+NEW: [Payment[id=1234567, email="example1@gmail.com", status=NEW, amountCents=10000], Payment[id=3333333, email="example3@gmail.com", status=NEW, amountCents=55000], Payment[id=1234567, email="example1@gmail.com", status=NEW, amountCents=10000], Payment[id=3333333, email="example3@gmail.com", status=NEW, amountCents=55000]]
+PAID: []
+FAILED: [Payment[id=1255567, email="example2@gmail.com", status=FAILED, amountCents=15000], Payment[id=1255567, email="example2@gmail.com", status=FAILED, amountCents=15000]]
